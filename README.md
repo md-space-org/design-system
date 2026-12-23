@@ -1,6 +1,6 @@
 # MD UI
 
-`md/ui` é a biblioteca de componentes React do MD Space, construída com Tailwind CSS e TypeScript. O pacote `@mdspace/ui` é privado e experimental. Consulte a [especificação](SPEC.md) para os critérios de aceite.
+`md/ui` é a biblioteca de componentes React do MD Space, construída com Tailwind CSS e TypeScript. O pacote `@mdspace/ui` está em fase experimental.
 
 ## Explorar
 
@@ -10,7 +10,7 @@ O ambiente de desenvolvimento usa Node 24 e pnpm 11.28.13. Após `pnpm install -
 
 ## Consumir o pacote experimental
 
-Use React e React DOM 19. Após a publicação restrita, instale com `npm install @mdspace/ui@alpha` em uma conta autorizada. Para usar localmente, execute `pnpm run release:pack` no repositório e instale o arquivo `.tgz` gerado em `artifacts/` no consumidor. O CSS é compilado na biblioteca, sem preflight global.
+Use React e React DOM 19. Instale a versão experimental com `npm install @mdspace/ui@alpha`. Para usar localmente, execute `pnpm run release:pack` no repositório e instale o arquivo `.tgz` gerado em `artifacts/` no consumidor. O CSS é compilado na biblioteca, sem preflight global.
 
 ```tsx
 import { ThemeProvider, Card, Badge, Button, Input } from '@mdspace/ui'
@@ -69,6 +69,6 @@ Para campos nativos, forneça `name` e `label`. Use `description` para instruç�
 
 Use `Dialog.Title` e ofereça uma ação de fechamento visível. O diálogo depende de suporte nativo a `showModal()`. Em Tabs, associe cada par de Trigger e Content pelo mesmo valor único. Defina uma aba inicial habilitada. Escolha `activationMode="manual"` se mudar de painel tiver custo alto.
 
-## Desenvolvimento e distribuição
+## Licença
 
-Agrupe implementação, histórias e testes em `src/components/<Nome>/`. Exporte o componente em `src/components/index.ts`. Confira a [especificação](SPEC.md), os [resultados de validação](VALIDACAO.md) e o [histórico de mudanças](CHANGELOG.md) antes de propor alterações de API. Todos os componentes estão em fase experimental. O fluxo de CI não publica pacotes. O roteiro de envio ao GitHub e ao npm fica em [PUBLICACAO.md](https://github.com/md-space-org/design-system/blob/main/PUBLICACAO.md) na raiz do repositório.
+O pacote está identificado como `UNLICENSED`. Os avisos das dependências distribuídas acompanham o pacote em `THIRD_PARTY_LICENSES.md`.

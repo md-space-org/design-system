@@ -1,6 +1,6 @@
 # Publicação do MD UI
 
-A versão inicial é `@mdspace/ui@0.1.0-alpha.0`. O repositório [md-space-org/design-system](https://github.com/md-space-org/design-system) é privado. A distribuição configurada no npm é restrita e usa a tag `alpha`. O domínio mdspace.com.br não concede acesso ao escopo npm. Confirme se sua conta pode publicar pacotes privados em `@mdspace`.
+A versão inicial é `@mdspace/ui@0.1.0-alpha.0`. O repositório [md-space-org/design-system](https://github.com/md-space-org/design-system) é privado. A distribuição configurada no npm é pública e usa a tag `alpha`. O domínio mdspace.com.br não concede acesso ao escopo npm. Confirme se sua conta pode publicar pacotes públicos em `@mdspace`.
 
 ## 1. Revisar e empacotar
 
@@ -31,10 +31,10 @@ git remote add origin https://github.com/md-space-org/design-system.git
 Revise e registre as mudanças locais na branch `main`. Se já estiverem registradas, pule o commit.
 
 ```sh
-git add package.json README.md PUBLICACAO.md
+git add package.json README.md PUBLICACAO.md CHANGELOG.md VALIDACAO.md SPEC.md tests/pack.mjs
 git diff --cached --check
 git diff --cached
-git commit -m "Link MD UI to the MD Space GitHub repository"
+git commit -m "Prepare public npm alpha release"
 git push -u origin main
 ```
 
@@ -50,18 +50,18 @@ git push origin v0.1.0-alpha.0
 
 ## 4. Publicar o arquivo aprovado
 
-Use o pacote gerado no commit aprovado ou extraia o artefato `md-ui-npm` da execução da tag para `artifacts/`. Confira a conta, o escopo, a versão e os arquivos. Se necessário, use `npm login --registry=https://registry.npmjs.org/`. Não grave credenciais no projeto.
+Use o pacote gerado no commit aprovado ou extraia o artefato `md-ui-npm` da execução da tag para `artifacts/`. Confira a conta, o escopo, a versão e os arquivos. A configuração pública torna o conteúdo do tarball acessível a qualquer pessoa. A licença atual é UNLICENSED. Confirme a licença desejada antes de enviar. Se necessário, use `npm login --registry=https://registry.npmjs.org/`. Não grave credenciais no projeto.
 
 ```sh
 npm whoami --registry=https://registry.npmjs.org/
-npm publish ./artifacts/mdspace-ui-0.1.0-alpha.0.tgz --dry-run --access restricted --tag alpha --registry=https://registry.npmjs.org/
+npm publish ./artifacts/mdspace-ui-0.1.0-alpha.0.tgz --dry-run --access public --tag alpha --registry=https://registry.npmjs.org/
 ```
 
 Somente após confirmar a simulação, execute o comando que envia o pacote e consulte o resultado.
 
 ```sh
-npm publish ./artifacts/mdspace-ui-0.1.0-alpha.0.tgz --access restricted --tag alpha --registry=https://registry.npmjs.org/
+npm publish ./artifacts/mdspace-ui-0.1.0-alpha.0.tgz --access public --tag alpha --registry=https://registry.npmjs.org/
 npm view @mdspace/ui@alpha version --registry=https://registry.npmjs.org/
 ```
 
-No consumidor autenticado, instale com `npm install @mdspace/ui@alpha`. Se houver erro de permissão ou plano, resolva o acesso ao escopo antes de tentar novamente. Mantenha o acesso restrito. Para versões futuras, atualize package.json, CHANGELOG.md e a tag correspondente.
+No consumidor, instale com `npm install @mdspace/ui@alpha`. Se houver erro de permissão, resolva o acesso ao escopo antes de tentar novamente. Para versões futuras, atualize package.json, CHANGELOG.md e a tag correspondente.

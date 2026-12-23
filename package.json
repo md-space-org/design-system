@@ -6,10 +6,6 @@
     "type": "git",
     "url": "git+https://github.com/md-space-org/design-system.git"
   },
-  "homepage": "https://github.com/md-space-org/design-system#readme",
-  "bugs": {
-    "url": "https://github.com/md-space-org/design-system/issues"
-  },
   "license": "UNLICENSED",
   "keywords": [
     "react",
@@ -20,7 +16,7 @@
   ],
   "publishConfig": {
     "registry": "https://registry.npmjs.org/",
-    "access": "restricted",
+    "access": "public",
     "tag": "alpha"
   },
   "type": "module",
@@ -28,9 +24,7 @@
   "files": [
     "dist",
     "THIRD_PARTY_LICENSES.md",
-    "CHANGELOG.md",
-    "SPEC.md",
-    "VALIDACAO.md"
+    "CHANGELOG.md"
   ],
   "sideEffects": [
     "**/*.css"

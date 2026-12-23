@@ -21,8 +21,8 @@ Verificações locais em 23/12/2026 com Node 24.9, React 19.3.1, TypeScript 5.9.
 
 ## Limites e próximas verificações
 
-- A suíte local cobre 32 testes. O teste de tokens verifica 28 pares em cada tema e referências a variáveis CSS. O Axe da prévia avalia a estrutura do DOM, sem medição de contraste renderizado ou reconhecimento de fontes de ícones.
+- A suíte local cobre 33 testes. O teste de tokens verifica 28 pares em cada tema e referências a variáveis CSS. O Axe da prévia avalia a estrutura do DOM, sem medição de contraste renderizado ou reconhecimento de fontes de ícones.
 - O lockfile está presente. Uma instalação congelada em ambiente limpo permanece pendente porque o cache offline não contém todos os metadados de dependências.
 - Executar a suíte de navegador com a prévia atualizada. Revisar as imagens nas duas larguras e nos dois temas. Estabelecer referências visuais apenas após aprovação humana.
 - Verificar navegação, anúncios, foco e erros com VoiceOver ou NVDA, ampliação de 200% e redução de movimento. Confirmar suporte nos navegadores alvo e medir cobertura antes de classificar componentes como estáveis.
-- Confirmar a permissão de publicação em @mdspace, a aprovação da versão e a política de distribuição. O candidato usa UNLICENSED e acesso restrito.
+- Confirmar a permissão de publicação em @mdspace, a aprovação da versão e a política de distribuição. O candidato usa UNLICENSED e acesso público no npm.

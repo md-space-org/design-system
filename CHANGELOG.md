@@ -2,7 +2,7 @@
 
 ## 23/12/2026 · Distribuição experimental
 
-Preparado o pacote restrito `@mdspace/ui` com tag `alpha`, testes de instalação isolada e validação em pushes para main e tags de versão. Nenhum envio automático.
+Preparado o pacote público `@mdspace/ui` com tag `alpha`, testes de instalação isolada e validação em pushes para main e tags de versão. Nenhum envio automático.
 
 ## 23/12/2026 · Identidade MD Space
 
@@ -10,7 +10,7 @@ A biblioteca passou de Forma UI para MD UI. Substitua `forma-ui` por `@mdspace/u
 
 ## 0.1.0-alpha.0 · 22/12/2026 · Local
 
-Primeira versão experimental. O pacote permanece privado e sem publicação.
+Primeira versão experimental. Candidato à publicação na tag alpha.
 
 - Adicionados os 15 componentes P0 e as primitivas Container, Stack, Grid e Divider.
 - Temas claro, escuro e do sistema com personalização de variáveis e escopo para portais.

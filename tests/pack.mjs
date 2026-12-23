@@ -5,7 +5,7 @@ import { join } from 'node:path'
 
 const manifest = JSON.parse(readFileSync('package.json', 'utf8'))
 assert.equal(manifest.name, '@mdspace/ui')
-assert.equal(manifest.publishConfig.access, 'restricted')
+assert.equal(manifest.publishConfig.access, 'public')
 assert.equal(manifest.publishConfig.tag, 'alpha')
 assert.ok(!manifest.private && manifest.version.includes('-alpha.'))
 const dir = 'artifacts'
@@ -31,7 +31,7 @@ for (const entry of [
 for (const file of files) {
   assert.match(
     file,
-    /^(package\.json|(?:README|SPEC|VALIDACAO|CHANGELOG|THIRD_PARTY_LICENSES)\.md|dist\/[\w./-]+\.(?:js|d\.ts|css))$/,
+    /^(package\.json|(?:README|CHANGELOG|THIRD_PARTY_LICENSES)\.md|dist\/[\w./-]+\.(?:js|d\.ts|css))$/,
   )
   assert.doesNotMatch(file, /\.(stories|test|spec)\./)
 }

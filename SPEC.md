@@ -4,7 +4,7 @@
 
 Documento funcional, visual e técnico para desenvolvedores front-end e mantenedores de aplicações web. **A aprovação permite desenvolver e testar localmente. A publicação exige autorização separada.**
 
-React, Tailwind CSS e identidade visual própria estão confirmados. MD UI é o design system do MD Space. A assinatura é `md/ui` e o pacote privado é `@mdspace/ui`. TypeScript integra a plataforma proposta. Valores, ferramentas complementares, prioridades e metas técnicas aguardam validação. Consulte [VALIDACAO.md](VALIDACAO.md) para distinguir requisitos e resultados verificados.
+React, Tailwind CSS e identidade visual própria estão confirmados. MD UI é o design system do MD Space. A assinatura é `md/ui` e o pacote público é `@mdspace/ui`. TypeScript integra a plataforma proposta. Valores, ferramentas complementares, prioridades e metas técnicas aguardam validação. Consulte [VALIDACAO.md](VALIDACAO.md) para distinguir requisitos e resultados verificados.
 
 ## 1. Visão e objetivos
 
@@ -282,7 +282,7 @@ Antes de cada publicação, conferir as licenças da versão utilizada e incluir
 |---|---|
 | Identidade visual | Validar o monograma MD, o verde-petróleo e os tons naturais |
 | Versões mínimas de React, Tailwind e navegadores | Definir após prova de integração |
-| Registro e visibilidade | Considerar registry privado para uso pessoal. Confirmar visibilidade do repositório e escopo npm |
+| Registro e visibilidade | npm público para `@mdspace/ui`. O repositório GitHub permanece privado |
 | Licença | Escolher conforme distribuição e visibilidade |
 | Pilotos | Dashboard e aplicação com formulários, preferencialmente existentes |
 | Fonte adicional de design | Figma opcional, com tokens versionados e Storybook como referências técnicas |
