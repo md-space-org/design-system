@@ -27,7 +27,7 @@ export function ColorSample({ name }: { name: string }) {
       type="button"
       ref={el}
       className="fu-color"
-      aria-label={'Copiar var(' + token + ')'}
+      title={'Copiar var(' + token + ')'}
       onClick={async () => {
         try {
           await navigator.clipboard.writeText('var(' + token + ')')
