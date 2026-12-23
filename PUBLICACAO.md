@@ -31,7 +31,7 @@ git remote add origin https://github.com/md-space-org/design-system.git
 Revise e registre as mudanças locais na branch `main`. Se já estiverem registradas, pule o commit.
 
 ```sh
-git add package.json README.md PUBLICACAO.md CHANGELOG.md VALIDACAO.md SPEC.md tests/pack.mjs
+git add LICENSE package.json README.md PUBLICACAO.md CHANGELOG.md VALIDACAO.md SPEC.md tests/pack.mjs
 git diff --cached --check
 git diff --cached
 git commit -m "Prepare public npm alpha release"
@@ -50,7 +50,7 @@ git push origin v0.1.0-alpha.0
 
 ## 4. Publicar o arquivo aprovado
 
-Use o pacote gerado no commit aprovado ou extraia o artefato `md-ui-npm` da execução da tag para `artifacts/`. Confira a conta, o escopo, a versão e os arquivos. A configuração pública torna o conteúdo do tarball acessível a qualquer pessoa. A licença atual é UNLICENSED. Confirme a licença desejada antes de enviar. Se necessário, use `npm login --registry=https://registry.npmjs.org/`. Não grave credenciais no projeto.
+Use o pacote gerado no commit aprovado ou extraia o artefato `md-ui-npm` da execução da tag para `artifacts/`. Confira a conta, o escopo, a versão e os arquivos. A configuração pública torna o conteúdo do tarball acessível a qualquer pessoa. Confira se o pacote inclui a licença MIT em `LICENSE` e os avisos em `THIRD_PARTY_LICENSES.md`. Se necessário, use `npm login --registry=https://registry.npmjs.org/`. Não grave credenciais no projeto.
 
 ```sh
 npm whoami --registry=https://registry.npmjs.org/

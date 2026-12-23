@@ -6,7 +6,7 @@
     "type": "git",
     "url": "git+https://github.com/md-space-org/design-system.git"
   },
-  "license": "UNLICENSED",
+  "license": "MIT",
   "keywords": [
     "react",
     "components",
@@ -23,6 +23,7 @@
   "packageManager": "pnpm@11.28.13",
   "files": [
     "dist",
+    "LICENSE",
     "THIRD_PARTY_LICENSES.md",
     "CHANGELOG.md"
   ],

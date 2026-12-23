@@ -226,6 +226,8 @@ A documentação global cobre introdução, instalação, imports de componentes
 4. Documentar quebras durante 0.x e aplicar SemVer após estabilização. Fornecer migração para incompatibilidades e descontinuar antes de remover quando possível.
 5. Confirmar licença, nome, escopo, visibilidade, registry e responsável. Publicar apenas com autorização explícita a partir de release ou tag aprovada. Impedir publicação pública acidental.
 
+O MD UI é distribuído sob a [licença MIT](LICENSE). O pacote npm deve incluir o texto integral da licença.
+
 ### 8.1. Licenças de terceiros
 
 Se adotarmos o Lucide, a [licença oficial](https://lucide.dev/license) permite uso comercial, modificação e redistribuição sem royalties. Ao redistribuir ícones, preservar os avisos de copyright e permissão da licença ISC e da MIT para os ícones herdados do Feather.
@@ -283,7 +285,6 @@ Antes de cada publicação, conferir as licenças da versão utilizada e incluir
 | Identidade visual | Validar o monograma MD, o verde-petróleo e os tons naturais |
 | Versões mínimas de React, Tailwind e navegadores | Definir após prova de integração |
 | Registro e visibilidade | npm público para `@mdspace/ui`. O repositório GitHub permanece privado |
-| Licença | Escolher conforme distribuição e visibilidade |
 | Pilotos | Dashboard e aplicação com formulários, preferencialmente existentes |
 | Fonte adicional de design | Figma opcional, com tokens versionados e Storybook como referências técnicas |
 | Idiomas e RTL | Textos localizáveis no MVP. RTL completo conforme demanda e validação |

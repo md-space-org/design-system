@@ -71,4 +71,4 @@ Use `Dialog.Title` e ofereça uma ação de fechamento visível. O diálogo depe
 
 ## Licença
 
-O pacote está identificado como `UNLICENSED`. Os avisos das dependências distribuídas acompanham o pacote em `THIRD_PARTY_LICENSES.md`.
+O MD UI é distribuído sob a [licença MIT](LICENSE). Os avisos das dependências distribuídas acompanham o pacote em `THIRD_PARTY_LICENSES.md`.

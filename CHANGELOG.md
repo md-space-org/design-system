@@ -2,6 +2,8 @@
 
 ## 23/12/2026 · Distribuição experimental
 
+Adotada a licença MIT, com o texto integral em `LICENSE` no repositório e no pacote npm.
+
 Preparado o pacote público `@mdspace/ui` com tag `alpha`, testes de instalação isolada e validação em pushes para main e tags de versão. Nenhum envio automático.
 
 ## 23/12/2026 · Identidade MD Space
