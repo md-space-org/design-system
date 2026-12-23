@@ -1,0 +1,219 @@
+.md-catalog {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: clamp(1rem, 4vw, 4rem);
+  background: var(--md-color-background);
+  color: var(--md-color-foreground);
+  font-family: var(--md-font-sans);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.book {
+  max-width: 64rem;
+  margin: auto;
+}
+
+.book > h1,
+.md-example > div > h2 {
+  margin: 0;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
+.book > p,
+.md-example > div > p {
+  color: var(--md-color-foreground-muted);
+  max-width: 62ch;
+}
+
+.md-cover {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(1.5rem, 5vw, 4rem);
+  gap: 2rem;
+  background: var(--md-color-foreground);
+  color: var(--md-color-background);
+  border-radius: var(--md-radius-xl);
+}
+
+.md-cover svg {
+  width: 24%;
+  flex: none;
+  color: var(--md-color-background);
+}
+
+.md-cover span {
+  font-size: var(--md-text-xs);
+  letter-spacing: 0.16em;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.md-cover h1 {
+  margin: 1.25rem 0;
+  font-size: clamp(2.25rem, 7vw, 5rem);
+  line-height: 1;
+  letter-spacing: -0.065em;
+}
+
+.md-cover p {
+  max-width: 48ch;
+  margin: 0;
+}
+
+.md-example {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  margin-top: clamp(2rem, 5vw, 4rem);
+  gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.md-example-heading,
+.book .scale {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.md-example-heading {
+  justify-content: space-between;
+}
+
+.book .scale {
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--md-color-border);
+}
+
+.book .scale code {
+  width: 11rem;
+}
+
+.book .samples {
+  display: grid;
+  gap: 2rem 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
+  margin-top: 2rem;
+}
+
+.book .swatch {
+  height: 5rem;
+  margin-bottom: 0.75rem;
+  background: var(--md-color-surface);
+  border: 1px solid var(--md-color-border);
+  border-radius: var(--md-radius-md);
+}
+
+@media (max-width: 44rem) {
+  .md-example {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .md-cover svg {
+    display: none;
+  }
+}
+.md-catalog nav.book {
+  margin-bottom: 1.5rem;
+}
+
+.demo-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  gap: var(--md-space-5);
+}
+.demo-form .md-card {
+  align-content: start;
+}
+.demo-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--md-space-3);
+  margin-block: var(--md-space-4);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 13rem minmax(0, 1fr);
+  gap: clamp(1.25rem, 5vw, 4rem);
+  margin-top: 1.5rem;
+}
+.gallery-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 1rem;
+}
+.gallery-items button {
+  justify-content: flex-start;
+}
+.gallery h2,
+.gallery h3,
+.book .md-example-heading h1 {
+  margin: 0;
+}
+.gallery article > p {
+  color: var(--md-color-foreground-muted);
+}
+.gallery article > .md-card {
+  margin-top: 1rem;
+}
+.gallery-sample {
+  min-width: 0;
+}
+.gallery-sample > button,
+.gallery-sample > .md-badge {
+  margin: 0.25rem;
+}
+@media (max-width: 44rem) {
+  .gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .gallery-items {
+    flex-direction: row;
+    overflow: auto;
+    padding: 0.25rem;
+  }
+  .gallery-items button {
+    flex: none;
+  }
+}
+
+.book .fu-color {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0.35rem;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  text-align: start;
+  cursor: copy;
+  font: inherit;
+  min-width: 0;
+}
+.fu-color .swatch,
+.fu-color code {
+  grid-column: 1 / -1;
+}
+.fu-color code {
+  color: var(--md-color-foreground-muted);
+  user-select: text;
+  font-size: 0.8125rem;
+}
+.fu-color span[aria-live] {
+  font:
+    0.8rem ui-monospace,
+    monospace;
+}
+.fu-color:focus-visible {
+  outline: 2px solid var(--md-color-focus);
+  outline-offset: 5px;
+}
+.fu-color:hover .swatch {
+  border-color: var(--md-color-foreground);
+}

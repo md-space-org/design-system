@@ -1,0 +1,102 @@
+.md-dialog,
+.md-tabs {
+  color: var(--md-color-foreground);
+  font-family: var(--md-font-sans);
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+.md-dialog {
+  box-sizing: border-box;
+  width: min(30rem, 100% - var(--md-space-8));
+  max-height: calc(100dvh - var(--md-space-8));
+  margin: auto;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: var(--md-space-6);
+  background: var(--md-color-surface);
+  border: 1px solid var(--md-color-border);
+  border-radius: var(--md-radius-lg);
+  box-shadow: var(--md-shadow-lg);
+}
+
+.md-dialog::backdrop {
+  background-color: var(--md-color-overlay, rgb(10 24 18 / 52%));
+}
+
+.md-dialog > h2 {
+  margin: 0;
+  font-size: var(--md-text-xl);
+  font-weight: var(--md-weight-semibold);
+}
+
+.md-dialog > p {
+  color: var(--md-color-foreground-muted);
+}
+
+.md-dialog-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--md-space-2);
+  justify-content: flex-end;
+  margin-block-start: var(--md-space-6);
+}
+
+.md-tabs > [role='tablist'] {
+  display: flex;
+  gap: var(--md-space-1);
+  overflow: auto;
+  padding: var(--md-space-1);
+  background: var(--md-color-surface-muted);
+  border-radius: var(--md-radius-md);
+}
+
+.md-tabs[data-orientation='vertical'] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: var(--md-space-4);
+}
+
+.md-tabs > [aria-orientation='vertical'] {
+  flex-direction: column;
+  align-self: start;
+}
+
+.md-tabs > [role='tablist'] > [role='tab'] {
+  flex: 1 0 auto;
+  padding: var(--md-space-2) var(--md-space-3);
+  min-height: var(--md-control-md);
+  font: inherit;
+  font-size: var(--md-text-sm);
+  font-weight: var(--md-weight-medium);
+  cursor: pointer;
+  border: 0;
+  border-radius: var(--md-radius-sm);
+  background: transparent;
+  color: var(--md-color-foreground-muted);
+}
+
+.md-tabs > [role='tablist'] > [aria-selected='true'] {
+  color: var(--md-color-on-accent);
+  background: var(--md-color-accent);
+  font-weight: var(--md-weight-bold);
+}
+
+.md-tabs > [role='tablist'] > :disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.md-tabs > [role='tablist'] > :enabled:hover {
+  text-decoration: underline;
+}
+
+.md-tabs > [role='tabpanel'] {
+  padding-block: var(--md-space-4);
+}
+
+.md-tabs > [role='tablist'] > :focus-visible,
+.md-tabs > [role='tabpanel']:focus-visible {
+  outline: 2px solid var(--md-color-focus);
+  outline-offset: 2px;
+}

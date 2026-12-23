@@ -1,0 +1,45 @@
+name: MD UI
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: pnpm/action-setup@v4
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run lint
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm build
+      - run: pnpm build:storybook
+      - run: node tests/catalog.mjs
+      - run: pnpm smoke
+      - run: pnpm build:preview && node tests/check-preview.mjs
+      - run: pnpm test:consumers
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm test:browser
+      - run: node tests/pack.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: md-ui-npm
+          path: artifacts/*.tgz
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-results
+          path: test-results/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preview
+          path: preview.html

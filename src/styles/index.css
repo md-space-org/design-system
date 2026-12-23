@@ -1,0 +1,92 @@
+@import 'tailwindcss/utilities.css' source(none);
+@import '../tokens/scales.css';
+@import '../tokens/colors.css';
+@import '../components/index.css';
+
+@import '../components/forms.css';
+@import '../components/foundation.css';
+
+@import '../components/interaction.css';
+@source "../components";
+
+@theme inline prefix(mdui) {
+  --color-ui-background: var(--md-color-background);
+  --color-ui-surface: var(--md-color-surface);
+  --color-ui-surface-muted: var(--md-color-surface-muted);
+  --color-ui-foreground: var(--md-color-foreground);
+  --color-ui-foreground-muted: var(--md-color-foreground-muted);
+  --color-ui-border: var(--md-color-border);
+  --color-ui-border-control: var(--md-color-border-control);
+  --color-ui-primary: var(--md-color-primary);
+  --color-ui-primary-hover: var(--md-color-primary-hover);
+  --color-ui-on-primary: var(--md-color-on-primary);
+  --color-ui-accent: var(--md-color-accent);
+  --color-ui-on-accent: var(--md-color-on-accent);
+  --color-ui-success: var(--md-color-success);
+  --color-ui-warning: var(--md-color-warning);
+  --color-ui-danger: var(--md-color-danger);
+  --color-ui-info: var(--md-color-info);
+  --color-ui-focus: var(--md-color-focus);
+  --color-ui-primary-pressed: var(--md-color-primary-pressed);
+  --color-ui-danger-hover: var(--md-color-danger-hover);
+  --color-ui-on-danger: var(--md-color-on-danger);
+  --color-ui-success-background: var(--md-color-success-background);
+  --color-ui-warning-background: var(--md-color-warning-background);
+  --color-ui-danger-background: var(--md-color-danger-background);
+  --color-ui-info-background: var(--md-color-info-background);
+  --color-ui-overlay: var(--md-color-overlay);
+  --color-ui-selected: var(--md-color-selected);
+  --color-ui-disabled: var(--md-color-disabled);
+  --color-ui-on-disabled: var(--md-color-on-disabled);
+  --font-ui-sans: var(--md-font-sans);
+  --spacing-ui-0: var(--md-space-0);
+  --spacing-ui-1: var(--md-space-1);
+  --spacing-ui-2: var(--md-space-2);
+  --spacing-ui-3: var(--md-space-3);
+  --spacing-ui-4: var(--md-space-4);
+  --spacing-ui-5: var(--md-space-5);
+  --spacing-ui-6: var(--md-space-6);
+  --spacing-ui-8: var(--md-space-8);
+  --spacing-ui-10: var(--md-space-10);
+  --spacing-ui-12: var(--md-space-12);
+  --spacing-ui-16: var(--md-space-16);
+  --radius-ui-xs: var(--md-radius-xs);
+  --radius-ui-sm: var(--md-radius-sm);
+  --radius-ui-md: var(--md-radius-md);
+  --radius-ui-lg: var(--md-radius-lg);
+  --radius-ui-xl: var(--md-radius-xl);
+  --radius-ui-full: var(--md-radius-full);
+  --text-ui-xs: var(--md-text-xs);
+  --text-ui-sm: var(--md-text-sm);
+  --text-ui-md: var(--md-text-md);
+  --text-ui-lg: var(--md-text-lg);
+  --text-ui-xl: var(--md-text-xl);
+  --text-ui-2xl: var(--md-text-2xl);
+  --text-ui-3xl: var(--md-text-3xl);
+  --text-ui-4xl: var(--md-text-4xl);
+  --shadow-ui-none: var(--md-shadow-none);
+  --shadow-ui-sm: var(--md-shadow-sm);
+  --shadow-ui-md: var(--md-shadow-md);
+  --shadow-ui-lg: var(--md-shadow-lg);
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+  --breakpoint-2xl: 96rem;
+}
+
+:where(.md-root, [data-md-theme]) {
+  @apply mdui:font-ui-sans mdui:text-ui-foreground;
+}
+
+:where([data-md-theme='dark']) {
+  color-scheme: dark;
+}
+
+:where([data-md-theme='light']) {
+  color-scheme: light;
+}
+
+:where([data-md-theme='system']) {
+  color-scheme: light dark;
+}

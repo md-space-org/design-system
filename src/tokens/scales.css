@@ -1,0 +1,65 @@
+:where(:root) {
+  --md-font-sans: Inter, system-ui, sans-serif;
+  --md-space-0: 0;
+  --md-space-1: 0.25rem;
+  --md-space-2: 0.5rem;
+  --md-space-3: 0.75rem;
+  --md-space-4: 1rem;
+  --md-space-5: 1.25rem;
+  --md-space-6: 1.5rem;
+  --md-space-8: 2rem;
+  --md-space-10: 2.5rem;
+  --md-space-12: 3rem;
+  --md-space-16: 4rem;
+
+  --md-radius-xs: 0.25rem;
+  --md-radius-sm: 0.5rem;
+  --md-radius-md: 0.75rem;
+  --md-radius-lg: 1rem;
+  --md-radius-xl: 1.5rem;
+  --md-radius-full: 9999px;
+
+  --md-text-xs: 0.75rem;
+  --md-text-sm: 0.875rem;
+  --md-text-md: 1rem;
+  --md-text-lg: 1.125rem;
+  --md-text-xl: 1.25rem;
+  --md-text-2xl: 1.5rem;
+  --md-text-3xl: 2rem;
+  --md-text-4xl: 2.5rem;
+  --md-weight-regular: 400;
+  --md-weight-medium: 500;
+  --md-weight-semibold: 600;
+  --md-weight-bold: 700;
+
+  --md-control-sm: 2.25rem;
+  --md-control-md: 2.75rem;
+  --md-control-lg: 3.25rem;
+  --md-icon-sm: 1rem;
+  --md-icon-md: 1.25rem;
+  --md-icon-lg: 1.5rem;
+  --md-duration-fast: 100ms;
+  --md-duration-normal: 150ms;
+  --md-duration-slow: 200ms;
+
+  --md-shadow-none: none;
+  --md-shadow-sm: 0 1px 3px rgb(12 34 24 / 8%);
+  --md-shadow-md: 0 4px 12px rgb(12 34 24 / 12%);
+  --md-shadow-lg: 0 12px 32px rgb(12 34 24 / 18%);
+
+  --md-layer-base: 0;
+  --md-layer-dropdown: 10;
+  --md-layer-sticky: 20;
+  --md-layer-overlay: 30;
+  --md-layer-dialog: 40;
+  --md-layer-toast: 50;
+  --md-layer-tooltip: 60;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(:root) {
+    --md-duration-fast: 0ms;
+    --md-duration-normal: 0ms;
+    --md-duration-slow: 0ms;
+  }
+}

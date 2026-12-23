@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MD UI · Catálogo</title>
+    <style>
+      body {
+        margin: 0;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        align-items: center;
+        margin-bottom: 1.5rem;
+      }
+      nav select {
+        margin-left: auto;
+        color: inherit;
+        background: var(--md-color-surface);
+        padding: 0.65rem;
+        border: 1px solid var(--md-color-border-control);
+        border-radius: var(--md-radius-sm);
+        font: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/stories/preview.tsx"></script>
+  </body>
+</html>

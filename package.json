@@ -1,0 +1,85 @@
+{
+  "name": "@mdspace/ui",
+  "version": "0.1.0-alpha.0",
+  "description": "MD UI — componentes React do MD Space com temas, tokens e TypeScript.",
+  "license": "UNLICENSED",
+  "keywords": [
+    "react",
+    "components",
+    "design-system",
+    "typescript",
+    "tailwindcss"
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "restricted",
+    "tag": "alpha"
+  },
+  "type": "module",
+  "packageManager": "pnpm@11.28.13",
+  "files": [
+    "dist",
+    "THIRD_PARTY_LICENSES.md",
+    "CHANGELOG.md",
+    "SPEC.md",
+    "VALIDACAO.md"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "scripts": {
+    "dev": "vite",
+    "storybook": "storybook dev -p 6006",
+    "build:storybook": "storybook build",
+    "lint": "eslint src tests stories .storybook",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "vite build --config vite.library.ts && tsc -p tsconfig.build.json",
+    "smoke": "node tests/package.mjs",
+    "format": "prettier --write src tests stories .storybook",
+    "build:preview": "node tests/preview.mjs",
+    "typecheck:core": "tsc -p tsconfig.core.json --noEmit",
+    "test:consumers": "node tests/consumers.mjs",
+    "test:browser": "playwright test tests/browser",
+    "prepack": "npm run build",
+    "verify": "npm run lint && npm run typecheck && npm test && npm run build && npm run smoke && npm run test:consumers && npm run build:storybook && node tests/catalog.mjs && npm run build:preview && node tests/check-preview.mjs",
+    "release:pack": "npm run verify && node tests/pack.mjs"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "eslint": "10.17.0",
+    "prettier": "3.10.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.77.0",
+    "vite": "8.4.5",
+    "vitest": "5.1.2",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/user-event": "^14.6.1",
+    "jsdom": "26.1.0",
+    "storybook": "^10.0.0",
+    "@storybook/react-vite": "^10.0.0",
+    "@storybook/addon-a11y": "^10.0.0",
+    "@storybook/addon-docs": "^10.0.0",
+    "@playwright/test": "^1.55.0",
+    "@axe-core/playwright": "^4.10.2"
+  }
+}

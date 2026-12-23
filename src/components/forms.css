@@ -1,0 +1,95 @@
+.md-textarea,
+.md-select {
+  display: block;
+  box-sizing: border-box;
+  font: inherit;
+  color: inherit;
+  width: 100%;
+  min-width: 0;
+  padding-block: var(--md-space-2);
+}
+.md-textarea {
+  resize: vertical;
+}
+.md-textarea::placeholder {
+  color: var(--md-color-foreground-muted);
+  opacity: 1;
+}
+.md-select option {
+  background: var(--md-color-surface);
+  color: var(--md-color-foreground);
+}
+.md-radio-group,
+.md-radio-group > legend {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+.md-radio-group > legend {
+  font-weight: var(--md-weight-semibold);
+}
+.md-field > .md-choice {
+  display: flex;
+  align-items: center;
+  gap: var(--md-space-3);
+  min-height: var(--md-control-md);
+  cursor: pointer;
+  width: fit-content;
+  max-width: 100%;
+  font-weight: var(--md-weight-medium);
+}
+.md-choice:has(:disabled) {
+  color: var(--md-color-on-disabled);
+  cursor: not-allowed;
+}
+.md-choice-input {
+  flex: none;
+  width: var(--md-icon-md);
+  height: var(--md-icon-md);
+  margin: 0;
+  accent-color: var(--md-color-primary);
+  cursor: inherit;
+}
+.md-choice-input:focus-visible {
+  outline: 2px solid var(--md-color-focus);
+  outline-offset: 2px;
+}
+.md-switch {
+  appearance: none;
+  display: grid;
+  align-items: center;
+  box-sizing: border-box;
+  width: var(--md-space-10);
+  height: var(--md-space-6);
+  padding: var(--md-space-1);
+  border-radius: var(--md-radius-full);
+  background: var(--md-color-border-control);
+}
+.md-switch::before {
+  content: '';
+  width: var(--md-space-4);
+  height: var(--md-space-4);
+  background: var(--md-color-surface);
+  border-radius: inherit;
+}
+.md-switch:checked {
+  background: var(--md-color-primary);
+}
+.md-switch:checked::before {
+  justify-self: end;
+  background: var(--md-color-on-primary);
+}
+.md-switch:disabled {
+  background: var(--md-color-disabled);
+}
+.md-switch:disabled::before {
+  background: var(--md-color-on-disabled);
+}
+@media (forced-colors: active) {
+  .md-switch {
+    appearance: auto;
+  }
+  .md-switch::before {
+    display: none;
+  }
+}

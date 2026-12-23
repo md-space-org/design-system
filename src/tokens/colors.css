@@ -1,0 +1,119 @@
+:where(:root) {
+  --md-dark-background: #111c18;
+  --md-dark-surface: #192821;
+  --md-dark-surface-muted: #23352c;
+  --md-dark-foreground: #edf5ec;
+  --md-dark-foreground-muted: #b0c4b6;
+  --md-dark-border: #4c6557;
+  --md-dark-border-control: #94a99a;
+  --md-dark-primary: #c8ec8d;
+  --md-dark-primary-hover: #daf8ad;
+  --md-dark-on-primary: #132c1c;
+  --md-dark-accent: #c8ec8d;
+  --md-dark-on-accent: #132c1c;
+  --md-dark-success: #84e0a6;
+  --md-dark-warning: #ffd787;
+  --md-dark-danger: #ff9b9b;
+  --md-dark-info: #99ceff;
+  --md-dark-focus: #c8ec8d;
+  --md-dark-primary-pressed: #b2d977;
+  --md-dark-danger-hover: #ffb8b8;
+  --md-dark-on-danger: #351617;
+  --md-dark-success-background: #143c2b;
+  --md-dark-warning-background: #443416;
+  --md-dark-danger-background: #462225;
+  --md-dark-info-background: #193749;
+  --md-dark-overlay: rgb(0 0 0 / 68%);
+}
+
+:where(:root, [data-md-theme='light'], [data-md-theme='system']) {
+  --md-color-background: #f6f7f2;
+  --md-color-surface: #ffffff;
+  --md-color-surface-muted: #edf0e9;
+  --md-color-foreground: #192b27;
+  --md-color-foreground-muted: #4e625b;
+  --md-color-border: #c6d3c9;
+  --md-color-border-control: #64766d;
+  --md-color-primary: #165743;
+  --md-color-primary-hover: #0d4332;
+  --md-color-on-primary: #ffffff;
+  --md-color-accent: #d4ef95;
+  --md-color-on-accent: #132c1c;
+  --md-color-success: #146642;
+  --md-color-warning: #84530d;
+  --md-color-danger: #a62c2e;
+  --md-color-info: #1f5b8c;
+  --md-color-focus: #14704f;
+  --md-color-primary-pressed: #083727;
+  --md-color-danger-hover: #842124;
+  --md-color-on-danger: #ffffff;
+  --md-color-success-background: #dcf5e3;
+  --md-color-warning-background: #fff1cd;
+  --md-color-danger-background: #ffe7e6;
+  --md-color-info-background: #e0f2ff;
+  --md-color-overlay: rgb(10 24 18 / 52%);
+  --md-color-selected: var(--md-color-accent);
+  --md-color-disabled: var(--md-color-surface-muted);
+  --md-color-on-disabled: var(--md-color-foreground-muted);
+}
+
+:where([data-md-theme='dark']) {
+  --md-color-background: var(--md-dark-background);
+  --md-color-surface: var(--md-dark-surface);
+  --md-color-surface-muted: var(--md-dark-surface-muted);
+  --md-color-foreground: var(--md-dark-foreground);
+  --md-color-foreground-muted: var(--md-dark-foreground-muted);
+  --md-color-border: var(--md-dark-border);
+  --md-color-border-control: var(--md-dark-border-control);
+  --md-color-primary: var(--md-dark-primary);
+  --md-color-primary-hover: var(--md-dark-primary-hover);
+  --md-color-on-primary: var(--md-dark-on-primary);
+  --md-color-accent: var(--md-dark-accent);
+  --md-color-on-accent: var(--md-dark-on-accent);
+  --md-color-success: var(--md-dark-success);
+  --md-color-warning: var(--md-dark-warning);
+  --md-color-danger: var(--md-dark-danger);
+  --md-color-info: var(--md-dark-info);
+  --md-color-focus: var(--md-dark-focus);
+  --md-color-primary-pressed: var(--md-dark-primary-pressed);
+  --md-color-danger-hover: var(--md-dark-danger-hover);
+  --md-color-on-danger: var(--md-dark-on-danger);
+  --md-color-success-background: var(--md-dark-success-background);
+  --md-color-warning-background: var(--md-dark-warning-background);
+  --md-color-danger-background: var(--md-dark-danger-background);
+  --md-color-info-background: var(--md-dark-info-background);
+  --md-color-overlay: var(--md-dark-overlay);
+  --md-color-selected: var(--md-color-accent);
+  --md-color-disabled: var(--md-color-surface-muted);
+  --md-color-on-disabled: var(--md-color-foreground-muted);
+}
+
+@media (prefers-color-scheme: dark) {
+  :where([data-md-theme='system']) {
+    --md-color-background: var(--md-dark-background);
+    --md-color-surface: var(--md-dark-surface);
+    --md-color-surface-muted: var(--md-dark-surface-muted);
+    --md-color-foreground: var(--md-dark-foreground);
+    --md-color-foreground-muted: var(--md-dark-foreground-muted);
+    --md-color-border: var(--md-dark-border);
+    --md-color-border-control: var(--md-dark-border-control);
+    --md-color-primary: var(--md-dark-primary);
+    --md-color-primary-hover: var(--md-dark-primary-hover);
+    --md-color-on-primary: var(--md-dark-on-primary);
+    --md-color-accent: var(--md-dark-accent);
+    --md-color-on-accent: var(--md-dark-on-accent);
+    --md-color-success: var(--md-dark-success);
+    --md-color-warning: var(--md-dark-warning);
+    --md-color-danger: var(--md-dark-danger);
+    --md-color-info: var(--md-dark-info);
+    --md-color-focus: var(--md-dark-focus);
+    --md-color-primary-pressed: var(--md-dark-primary-pressed);
+    --md-color-danger-hover: var(--md-dark-danger-hover);
+    --md-color-on-danger: var(--md-dark-on-danger);
+    --md-color-success-background: var(--md-dark-success-background);
+    --md-color-warning-background: var(--md-dark-warning-background);
+    --md-color-danger-background: var(--md-dark-danger-background);
+    --md-color-info-background: var(--md-dark-info-background);
+    --md-color-overlay: var(--md-dark-overlay);
+  }
+}
