@@ -2,6 +2,14 @@
   "name": "@mdspace/ui",
   "version": "0.1.0-alpha.0",
   "description": "MD UI — componentes React do MD Space com temas, tokens e TypeScript.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/md-space-org/design-system.git"
+  },
+  "homepage": "https://github.com/md-space-org/design-system#readme",
+  "bugs": {
+    "url": "https://github.com/md-space-org/design-system/issues"
+  },
   "license": "UNLICENSED",
   "keywords": [
     "react",

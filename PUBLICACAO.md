@@ -1,6 +1,6 @@
 # Publicação do MD UI
 
-A versão inicial é `@mdspace/ui@0.1.0-alpha.0`. O repositório sugerido é `md-ui`, privado. A distribuição configurada no npm é restrita e usa a tag `alpha`. O domínio mdspace.com.br não concede acesso ao escopo npm. Confirme se sua conta pode publicar pacotes privados em `@mdspace`.
+A versão inicial é `@mdspace/ui@0.1.0-alpha.0`. O repositório [md-space-org/design-system](https://github.com/md-space-org/design-system) é privado. A distribuição configurada no npm é restrita e usa a tag `alpha`. O domínio mdspace.com.br não concede acesso ao escopo npm. Confirme se sua conta pode publicar pacotes privados em `@mdspace`.
 
 ## 1. Revisar e empacotar
 
@@ -15,24 +15,28 @@ O segundo comando executa lint, tipos, testes, builds, instalação nos consumid
 
 ## 2. Enviar ao GitHub
 
-Para a primeira publicação de um projeto sem Git, use os comandos abaixo. Confira a conta ativa e os arquivos preparados antes de criar o commit. Se já houver repositório, preserve o histórico e o remoto existente.
+O repositório já existe. Confira a branch e os remotos configurados.
 
 ```sh
-gh auth status
-git init -b main
-git add .
-git diff --cached --stat
+git status -sb
+git remote -v
+```
+
+Se ainda não houver um remoto chamado `origin`, adicione o endereço oficial.
+
+```sh
+git remote add origin https://github.com/md-space-org/design-system.git
+```
+
+Revise e registre as mudanças locais na branch `main`. Se já estiverem registradas, pule o commit.
+
+```sh
+git add package.json README.md PUBLICACAO.md
 git diff --cached --check
+git diff --cached
+git commit -m "Link MD UI to the MD Space GitHub repository"
+git push -u origin main
 ```
-
-Confirme que não há credenciais, arquivos de ambiente ou diretórios gerados. Depois, para criar um repositório privado novo na conta ativa, execute
-
-```sh
-git commit -m "Prepare MD UI 0.1.0-alpha.0"
-gh repo create md-ui --private --source=. --remote=origin --push
-```
-
-Se o repositório remoto vazio já existe, substitua o comando de criação por `git remote add origin URL_DO_REPOSITORIO` e `git push -u origin main`. Caso precise entrar na conta, use `gh auth login` antes do envio.
 
 ## 3. Aprovar a versão
 

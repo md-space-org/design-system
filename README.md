@@ -71,4 +71,4 @@ Use `Dialog.Title` e ofereça uma ação de fechamento visível. O diálogo depe
 
 ## Desenvolvimento e distribuição
 
-Agrupe implementação, histórias e testes em `src/components/<Nome>/`. Exporte o componente em `src/components/index.ts`. Confira a [especificação](SPEC.md), os [resultados de validação](VALIDACAO.md) e o [histórico de mudanças](CHANGELOG.md) antes de propor alterações de API. Todos os componentes estão em fase experimental. O fluxo de CI não publica pacotes. O roteiro de envio ao GitHub e ao npm fica em `PUBLICACAO.md` na raiz do repositório.
+Agrupe implementação, histórias e testes em `src/components/<Nome>/`. Exporte o componente em `src/components/index.ts`. Confira a [especificação](SPEC.md), os [resultados de validação](VALIDACAO.md) e o [histórico de mudanças](CHANGELOG.md) antes de propor alterações de API. Todos os componentes estão em fase experimental. O fluxo de CI não publica pacotes. O roteiro de envio ao GitHub e ao npm fica em [PUBLICACAO.md](https://github.com/md-space-org/design-system/blob/main/PUBLICACAO.md) na raiz do repositório.
